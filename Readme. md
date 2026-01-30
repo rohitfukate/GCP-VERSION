@@ -1,0 +1,89 @@
+# Inventory Management System  
+A full-stack web application built with **Next.js (Frontend)** and **Django REST Framework (Backend)** demonstrating:
+
+- Full CRUD (UI + REST APIs)
+- Data visualization / reporting
+- Third-party API integration
+- Production deployment using **Google Cloud Platform (GCP)**  
+- PostgreSQL database (Cloud SQL)
+
+This project fulfills all the required criteria for the Full-Stack Demo Task.
+
+---
+
+## 🚀 Live Application Links
+
+### 🔹 Frontend (Live UI)
+https://inventory-frontend.vercel.app
+
+### 🔹 Backend API (GCP Cloud Run)
+https://inventory-backend-gcp.run.app/api/
+
+### 🎥 Screen Recording (3–5 minutes)
+https://drive.google.com/file/d/1wumfqBxFdyHM6NzX0nah0jY6Anxwkt_G/view
+
+---
+
+# 🧩 Tech Stack
+
+## Frontend
+- Next.js (React)
+- TailwindCSS
+- Axios
+- Chart.js for dashboard visualizations
+- Deployed on **Vercel**
+
+## Backend
+- Python + Django REST Framework
+- PostgreSQL
+- Third-party API integration
+- Dockerized & deployed on **GCP Cloud Run**
+- Database hosted on **GCP Cloud SQL**
+
+---
+
+# 📦 Features
+
+### ✔ Full CRUD Functionality  
+Users can:
+- Create items  
+- View list + details  
+- Update items  
+- Delete items  
+
+CRUD works from:
+1. UI  
+2. REST API endpoints  
+3. Live deployed environment  
+
+### ✔ REST API Endpoints (Examples)
+ GET /api/items/
+POST /api/items/
+GET /api/items/<id>/
+PUT /api/items/<id>/
+PATCH /api/items/<id>/
+DELETE /api/items/<id>/
+
+### ✔ Data Visualization / Reporting  
+Dashboard Path:  
+`/dashboard`
+
+Includes:
+- Category breakdown  
+- Status-wise distribution  
+- Live updates after CRUD  
+
+### ✔ Third-Party API Integration  
+Example Path:  
+`/api/external/`  
+
+Data fetched from an external API and stored/displayed.
+
+---
+
+# 🖥 Local Development Setup
+
+## 1️⃣ Clone the Repositories
+```bash
+git clone https://github.com/rohitfukate/Frontend-repo
+git clone https://github.com/rohitfukate/Backend-repo
